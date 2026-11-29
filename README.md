@@ -23,5 +23,6 @@ Here are things about me:
 - Engineering coding languages: C,C++,Python(Currently Learning),Matlab
 - Academic typesetting languages: Latex 
 - Academic English Skills and daily oriented English: 7.5 in IELTs (claiming in year 2025)
+- Visualization tools: Matlab, Python(Currently Learning), RStudio
 
 
